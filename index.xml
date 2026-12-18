@@ -26,7 +26,7 @@
       <link>https://danielgratzer.com/courses/type-theory-f-2026/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://danielgratzer.com/courses/type-theory-f-2026/</guid>
-      <description>&lt;h2 id=&#34;basic-information&#34;&gt;Basic Information&lt;/h2&gt;&#xA;&lt;p&gt;This is a joint series of lectures with Carlo Angiuli aimed at graduate&#xA;students and researchers on the modern design of full-spectrum dependent type&#xA;theories, such as the core calculi of proof assistants like Agda, Coq, and&#xA;Lean. The goal is to prepare researchers with some exposure to proof assistants&#xA;to engage with current research on dependent type theory. The course is based&#xA;on the textbook draft&#xA;&lt;a href=&#34;https://danielgratzer.com/papers/type-theory-book.pdf&#34;&gt;Principles of Dependent Type theory&lt;/a&gt;.&lt;/p&gt;</description>
+      <description>&lt;h2 id=&#34;basic-information&#34;&gt;Basic Information&lt;/h2&gt;&#xA;&lt;p&gt;This is a joint series of lectures with Carlo Angiuli aimed at graduate&#xA;students and researchers on the modern design of full-spectrum dependent type&#xA;theories, such as the core calculi of proof assistants like Agda, Coq, and&#xA;Lean. The goal is to prepare researchers with some exposure to proof assistants&#xA;to engage with current research on dependent type theory. The course is based&#xA;on the textbook draft&#xA;&lt;a href=&#34;https://danielgratzer.com/papers/type-theory-book.pdf&#34;&gt;Principles of Dependent Type Theory&lt;/a&gt;.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Modern Dependent Type Theory</title>
